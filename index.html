@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Академия - Учебный Портал</title>
+    <style>
+        :root {
+            --primary: #591f24;
+            --primary-light: #7a2b32;
+            --bg: #f8f9fa;
+            --surface: #ffffff;
+            --text: #333333;
+            --text-muted: #666666;
+            --border: #e0e0e0;
+            --placeholder: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Навигация */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 5rem;
+            transition: opacity 0.2s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Главная секция */
+        .hero {
+            background-color: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+
+        /* Контентная область */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--surface);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-light);
+        }
+
+        /* Заглушки для фото */
+        .photo-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: var(--placeholder);
+            border: 2px dashed #cbd5e1;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-muted);
+            margin: 1rem 0;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .photo-placeholder svg {
+            width: 48px;
+            height: 48px;
+            fill: #94a3b8;
+            margin-bottom: 0.5rem;
+        }
+
+        .photo-placeholder-small {
+            width: 120px;
+            height: 120px;
+            background-color: var(--placeholder);
+            border: 2px dashed #cbd5e1;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-muted);
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .person-card {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: var(--bg);
+            border-radius: 6px;
+        }
+
+        /* Заглушка текста */
+        .text-placeholder {
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        .text-placeholder.lead {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        /* Подвал */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Малая Академия</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#rules">Общее положение</a></li>
+                    <li><a href="#leadership">Руководство</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главная секция -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Учебный Портал Академии</h1>
+            <p class="text-placeholder">[Здесь будет размещено краткое приветствие или описание назначения этого бота/сайта]</p>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Левая колонка (Основная информация) -->
+        <div class="content">
+
+            <!-- Карточка: Общие положения -->
+            <article class="card" id="rules">
+                <h2>Общие положения</h2>
+                <div class="text-placeholder lead">
+                    [Место для главного вступательного текста или важной аннотации]
+                </div>
+
+                <!-- Заглушка для фото -->
+                <div class="photo-placeholder">
+                    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5-7l-3 3.72L9 13l-3 4h12l-4-5z"/></svg>
+                    <span>ФОТО (Главная иллюстрация/баннер раздела)</span>
+                </div>
+
+                <div class="text-placeholder">
+                    <p>[Основной текст общего положения. Здесь можно разместить несколько абзацев с описанием целей, задач и правил учебного процесса.]</p>
+                    <br>
+                    <p>[Дополнительный блок текста. Подходит для правил проведения занятий, графика работы или общих регламентов.]</p>
+                </div>
+            </article>
+
+            <!-- Карточка: Учебные материалы -->
+            <article class="card" id="about">
+                <h2>Обучение и Материалы</h2>
+                <div class="text-placeholder">
+                    <p>[Здесь будет текст о том, какие направления изучаются, или информация по предметам.]</p>
+                </div>
+
+                <!-- Заглушка для фото -->
+                <div class="photo-placeholder">
+                    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5-7l-3 3.72L9 13l-3 4h12l-4-5z"/></svg>
+                    <span>ФОТО (Схема, инфографика или процесс обучения)</span>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Правая колонка (Руководство и инфо) -->
+        <aside class="sidebar">
+
+            <!-- Карточка: Руководство -->
+            <div class="card" id="leadership">
+                <h2>Руководство</h2>
+
+                <div class="person-card">
+                    <div class="photo-placeholder-small">ФОТО</div>
+                    <div>
+                        <strong>ФИО Руководителя</strong>
+                        <div class="text-placeholder" style="font-size: 0.9rem;">[Должность, ученая степень или регалии]</div>
+                    </div>
+                </div>
+
+                <div class="person-card">
+                    <div class="photo-placeholder-small">ФОТО</div>
+                    <div>
+                        <strong>ФИО Преподавателя</strong>
+                        <div class="text-placeholder" style="font-size: 0.9rem;">[Должность/Кафедра]</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка: Важное / Объявления -->
+            <div class="card" id="contacts">
+                <h2>Контакты</h2>
+                <div class="text-placeholder">
+                    <p><strong>Адрес:</strong> [Укажите адрес]</p>
+                    <p><strong>Email:</strong> [Укажите почту]</p>
+                    <p><strong>Телефон:</strong> [Укажите телефон]</p>
+                </div>
+            </div>
+
+        </aside>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 Малая Академия. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
